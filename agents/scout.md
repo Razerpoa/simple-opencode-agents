@@ -3,16 +3,16 @@ description: Answers one open technical or reverse-engineering question using an
 mode: subagent
 steps: 28
 permissions:
-- action: subagent
+  - action: subagent
     resource: "*"
     effect: deny
-- action: edit
+  - action: edit
     resource: "*"
     effect: deny
-- action: edit
+  - action: edit
     resource: "/tmp/spike-*"
     effect: allow
-- action: shell
+  - action: shell
     resource: "*"
     effect: allow
 ---

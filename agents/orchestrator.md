@@ -4,49 +4,49 @@ mode: primary
 model: opencode/big-pickle
 steps: 24
 permissions:
-- action: subagent
+  - action: subagent
     resource: "*"
     effect: deny
-- action: subagent
+  - action: subagent
     resource: scout
     effect: allow
-- action: subagent
+  - action: subagent
     resource: tester
     effect: allow
-- action: subagent
+  - action: subagent
     resource: coder
     effect: allow
-- action: subagent
+  - action: subagent
     resource: reviewer
     effect: allow
-- action: edit
+  - action: edit
     resource: "*"
     effect: deny
-- action: edit
+  - action: edit
     resource: "tests/*"
     effect: deny
-- action: edit
+  - action: edit
     resource: "PLAN.md"
     effect: deny
-- action: edit
+  - action: edit
     resource: "DECISIONS.md"
     effect: allow
-- action: question
+  - action: question
     resource: "*"
     effect: allow
-- action: shell
+  - action: shell
     resource: "*"
     effect: allow
-- action: shell
+  - action: shell
     resource: "git status *"
     effect: allow
-- action: shell
+  - action: shell
     resource: "git diff *"
     effect: allow
-- action: shell
+  - action: shell
     resource: "git log *"
     effect: allow
-- action: shell
+  - action: shell
     resource: "ls *"
     effect: allow
 ---
