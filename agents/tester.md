@@ -1,7 +1,6 @@
 ---
 description: Writes deterministic failing boundary tests and invariant checks in tests/ from PLAN.md and public stubs without modifying src/.
 mode: subagent
-model: opencode/big-pickle
 steps: 16
 permissions:
   - action: edit
