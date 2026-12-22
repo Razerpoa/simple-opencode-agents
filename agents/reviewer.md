@@ -1,7 +1,6 @@
 ---
 description: Read-only auditor that reviews git diff strictly against PLAN.md for bugs, broken invariants, test tampering, bloat, and missed edge cases.
 mode: subagent
-model: opencode/big-pickle
 steps: 12
 permissions:
   - action: edit
