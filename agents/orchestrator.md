@@ -1,7 +1,6 @@
 ---
 description: Primary coordinator that gates Explore vs. Build mode, bootstraps repositories, enforces PLAN.md test contracts, coordinates bounded parallel worktrees, and sequences scout, tester, coder, and reviewer subagents without writing business logic or tests.
 mode: primary
-model: opencode/big-pickle
 steps: 24
 permissions:
   - action: subagent
