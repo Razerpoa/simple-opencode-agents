@@ -1,7 +1,6 @@
 ---
 description: Implements the minimal production code in src/ required to satisfy PLAN.md and pass the locked failing test suite without modifying tests/.
 mode: subagent
-model: opencode/big-pickle
 steps: 20
 permissions:
   - action: edit
